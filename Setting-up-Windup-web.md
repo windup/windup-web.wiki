@@ -1,5 +1,7 @@
 _Notes about how to develop and test._
 
+How to [setup windup-web video](https://www.youtube.com/watch?v=Bh-mAFQZk6Q).
+
 1. Build windup core (and all it needs before that).
 1. Build `windup-web`.
 1. Start WildFly 10 / EAP 7
