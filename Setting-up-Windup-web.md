@@ -1,9 +1,12 @@
 _Notes about how to develop and test._
 
-1) Start WildFly 10 / EAP 7
-2) Create an exploded deployment, point it to the exploded WAR in `target/` 
+1. Build windup core (and all it needs before that).
+1. Build `windup-web`.
+1. Start WildFly 10 / EAP 7
+1. Deploy `windup-web/services`.
+2. Create an exploded `windup-web/ui` deployment, point it to the exploded WAR in `target/` 
 
-standalone.xml:
+In `standalone.xml`:
 
 ```xml
     <deployments>
