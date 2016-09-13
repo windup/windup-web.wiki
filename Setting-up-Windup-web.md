@@ -4,6 +4,9 @@ How to [setup windup-web video](https://www.youtube.com/watch?v=Bh-mAFQZk6Q).
 
 1. Build windup core (and all it needs before that).
 1. Build `windup-web`.
+1. Configure WildFly JMS queues: https://github.com/windup/windup-web/blob/master/scripts/eap-setup.cli
+    > jms-queue add --queue-address=executorQueue --entries=queues/executorQueue
+    > jms-queue add --queue-address=statusUpdateQueue --entries=queues/statusUpdateQueue
 1. Start WildFly 10 / EAP 7
 1. Deploy `windup-web/services`.
 2. Create an exploded `windup-web/ui` deployment, point it to the exploded WAR in `target/` 
