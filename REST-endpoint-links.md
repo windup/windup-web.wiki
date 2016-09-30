@@ -13,7 +13,7 @@
 Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/3584>
 
 * GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/by-type/{vertexType}>  
-Example: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
+Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
 
 POST - create, PUT - update, DELETE - delete
 
