@@ -1,8 +1,8 @@
 # REST endpoint links
 
-### Misc
-
-<http://localhost:8080/windup-web-services/rest/configuration>
+### Windup, misc
+* Resteasy registry - all endpoints: <http://localhost:8080/windup-web-services/rest/resteasy/registry>
+* Windup config: <http://localhost:8080/windup-web-services/rest/configuration>
 
 ### Apps
 <http://localhost:8080/windup-web-services/rest/registeredApplications/list>  
