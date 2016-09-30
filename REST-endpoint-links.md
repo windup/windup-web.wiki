@@ -5,21 +5,21 @@
 * Windup config: <http://localhost:8080/windup-web-services/rest/configuration>
 
 ### Apps
-<http://localhost:8080/windup-web-services/rest/registeredApplications/list>  
+* <http://localhost:8080/windup-web-services/rest/registeredApplications/list>  
 0/applicationGroup/executions/0/id
 
 ### Graph
-GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/{id}>
+* GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/{id}>  
 Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/3584>
 
-GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/by-type/{vertexType}>  
+* GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/by-type/{vertexType}>  
 Example: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
 
 POST - create, PUT - update, DELETE - delete
 
 
 ### File 
-<http://localhost:8080/windup-web-services/rest/file/pathExists>
+* <http://localhost:8080/windup-web-services/rest/file/pathExists>
 {path=x}
 
 Base: <http://localhost:8080/windup-web-services/rest/>
