@@ -24,4 +24,5 @@
 * <http://localhost:8080/windup-web-services/rest/file/pathExists>
 {path=x}
 
-Base: <http://localhost:8080/windup-web-services/rest/>
+Base: <http://localhost:8080/windup-web-services/rest/>  
+RestEasy docs: http://docs.jboss.org/resteasy/docs/3.0.19.Final/userguide/html_single/index.html
