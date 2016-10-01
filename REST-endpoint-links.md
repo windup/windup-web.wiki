@@ -17,6 +17,7 @@
 * GET <http://localhost:8080/windup-web-services/rest/graph/by-type/{type}>  
   Ex: <http://localhost:8080/windup-web-services/rest/graph/by-type/WarArchiveModel>
 * POST - create, PUT - update, DELETE - delete
+* Test - returns static string: <http://localhost:8080/windup-web-services/rest/graph/test>
 
 
 ### File 
