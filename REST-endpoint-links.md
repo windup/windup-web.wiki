@@ -8,14 +8,15 @@
 * <http://localhost:8080/windup-web-services/rest/registeredApplications/list>  
 0/applicationGroup/executions/0/id
 
+
 ### Graph
 * GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/{id}>  
-Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/3584>
-
+  Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/3584>
 * GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/by-type/{vertexType}>  
-Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
-
-POST - create, PUT - update, DELETE - delete
+  Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
+* GET <http://localhost:8080/windup-web-services/rest/graph/by-type/{type}>  
+  Ex: <http://localhost:8080/windup-web-services/rest/graph/by-type/WarArchiveModel>
+* POST - create, PUT - update, DELETE - delete
 
 
 ### File 
