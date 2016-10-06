@@ -24,6 +24,11 @@ In `standalone.xml`:
     </deployments>
 ```
 
+Once this is set up, you can undeploy and deploy using CLI:
+
+    undeploy windup-web-services.war
+    deploy   /home/ondra/work/Migration/windup-web/services/target/windup-web-services --unmanaged
+
 Testing
 =======
 
