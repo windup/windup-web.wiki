@@ -35,14 +35,3 @@ Once this is set up, you can undeploy and deploy using CLI:
     ## This wouldn't work because it would not add the .war suffix:
     deploy   /home/ondra/work/Migration/windup-web/services/target/windup-web-services --unmanaged
 
-
-Testing
-=======
-
-```
-cd windup-web/
-mvn clean install -DskipTests
-cd target
-python -m SimpleHTTPServer 8000
-http://localhost:8000/windup-web/tests/unit-tests.html
-```
