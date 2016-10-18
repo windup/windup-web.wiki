@@ -6,9 +6,11 @@ How to [setup windup-web video](https://www.youtube.com/watch?v=Bh-mAFQZk6Q).
 1. Build `windup-web`.
 1. Configure WildFly JMS queues. [CLI script](https://github.com/windup/windup-web/blob/master/scripts/eap-setup.cli):
 
+```
     jms-queue add --queue-address=executorQueue --entries=queues/executorQueue
     jms-queue add --queue-address=statusUpdateQueue --entries=queues/statusUpdateQueue
     jms-queue add --queue-address=packageDiscoveryQueue --entries=queues/packageDiscoveryQueue
+```
 
 1. [Install and configure Keycloak](https://github.com/windup/windup-web/blob/master/KEYCLOAK-SETUP.md)
 1. Start WildFly 10 / EAP 7
