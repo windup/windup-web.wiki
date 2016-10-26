@@ -7,3 +7,6 @@ Run maven with parameter:
 
 ## Debugging application
 Run wildfly with `--debug` parameter
+
+## Inspecting the H2 database
+http://www.jboss.org/quickstarts/eap/h2-console/
