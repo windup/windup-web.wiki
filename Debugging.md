@@ -12,3 +12,9 @@ Run wildfly with `--debug` parameter
 
 ## Inspecting the H2 database
 http://www.jboss.org/quickstarts/eap/h2-console/
+
+## Using Postman ##
+To use postman, do not select anything in Authorization tab and proceed right into Headers. Create new entry 'Authorization' and copy the header value from some recent request in browser network panel. 
+
+Be aware of changing token every few minutes. It gets annoying after while, so disabling security (for debugging) might be an option. In file `services/src/main/webapp/WEB-INF/web.xml` comment out `<security-constraint>` section.
+
