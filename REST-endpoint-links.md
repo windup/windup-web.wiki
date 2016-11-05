@@ -1,7 +1,8 @@
 # REST endpoint links
 
 ### Windup, misc
-* Resteasy registry - all endpoints: <http://localhost:8080/windup-web-services/rest/resteasy/registry>
+* Resteasy registry - endpoints: <http://localhost:8080/windup-web-services/rest/resteasy/registry>
+* Resteasy furnace - endpoints:  <http://localhost:8080/windup-web-services/rest-furnace/resteasy/registry>
 * Windup config: <http://localhost:8080/windup-web-services/rest/configuration>
 
 ### Apps
@@ -10,14 +11,14 @@
 
 
 ### Graph
-* GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/{id}>  
-  Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/3584>
-* GET <http://localhost:8080/windup-web-services/rest/graph/{executionID}/by-type/{vertexType}>  
-  Ex: <http://localhost:8080/windup-web-services/rest/graph/1871/by-type/WarArchiveModel>
-* GET <http://localhost:8080/windup-web-services/rest/graph/by-type/{type}>  
-  Ex: <http://localhost:8080/windup-web-services/rest/graph/by-type/WarArchiveModel>
+* GET <http://localhost:8080/windup-web-services/rest-furnace/graph/{executionID}/{id}>  
+  Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/1871/3584>
+* GET <http://localhost:8080/windup-web-services/rest-furnace/graph/{executionID}/by-type/{vertexType}>  
+  Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/1871/by-type/WarArchiveModel>
+* GET <http://localhost:8080/windup-web-services/rest-furnace/graph/by-type/{type}>  
+  Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/by-type/WarArchiveModel>
 * POST - create, PUT - update, DELETE - delete
-* Test - returns static string: <http://localhost:8080/windup-web-services/rest/graph/test>
+* Test - returns static string: <http://localhost:8080/windup-web-services/rest-furnace/graph/test>
 
 
 ### File 
