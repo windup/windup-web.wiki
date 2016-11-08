@@ -1,21 +1,81 @@
 # Unit Testing Angular 2 Application
 ## Testing services
+
+### Using Jasmine spy, controlling method calls
+Jasmine spy can be used to control if some method is getting called, how many times it has been called, which argument were passed and so on. It can even fake response from method call.
+
+To create spy on existing object, call `spyOn(object, 'method')`. Now you can use spy instead of original object instance.
+
 ### Mocking dependencies
+Jasmine can be used to mock dependencies. It uses spies again, but when there is no existing object instance, it needs to create spy object using  `jasmine.createSpyObj`. First argument is name of created object and second argument is string array of method names.
+
+Usage might look like this:
+```
+let migrationIssuesSpy = jasmine.createSpyObj('MigrationIssuesService', [
+                        'getAggregatedIssues',
+                        'getIssuesPerFile'
+                    ])
+```
+
 
 ### Mocking backend
-Example how to mock backend: https://github.com/windup/windup-web/blob/master/ui/src/main/webapp/tests/app/registeredapplication.service.spec.ts
+When you want to mock backend, you need to add this:
 
-(I will add more instructions what is going on there later)
+```
+{
+ provide: Http,
+ useFactory: (backend: ConnectionBackend, defaultOptions: BaseRequestOptions) => {
+     return new Http(backend, defaultOptions);
+ },
+ deps: [MockBackend, BaseRequestOptions]
+}
+```
+
+To `TestBed.configureTestingModule` `providers`. It will create Http object with MockBackend which won't do actual Http requests, but call Observable instead.
+
+In tested method you can use `inject()` to get `MockBackend` instance. `MockBackend.connections.subscribe` subscribes to Observable which creates new event for each HTTP request. 
+To create mock response, call `connection.mockRespond` method. For most use cases providing JSON data is enough, so creating `new Response(new ResponseOptions({ body: {// this is JSON response, it can be any valid JSON} })` will create response.
+
+See example below:
+
+```
+it('Should make a POST request on backend with path', async(inject([FileService, MockBackend],
+  (service: FileService, mockBackend: MockBackend) => {
+
+    mockBackend.connections.subscribe((connection: MockConnection) => {
+        expect(connection.request.url).toEqual(Constants.REST_BASE + '/file/pathExists');
+        expect(connection.request.method).toEqual(RequestMethod.Post);
+        expect(connection.request.getBody()).toEqual('src/main/java');
+        connection.mockRespond(new Response(new ResponseOptions({
+            body: true
+        })));
+    });
+
+    service.pathExists("src/main/java").toPromise()
+        .then(result => {
+            expect(result).toEqual(true);
+        }, error => {
+            expect(false).toBeTruthy("Service call failed due to: " + error);
+        });
+})));
+```
+Full example here:
+https://github.com/windup/windup-web/blob/master/ui/src/main/webapp/tests/app/file.service.spec.ts
+
+If you need to create mock backend which will handle multiple requests with different responses, add `if-else` statements into code and check request properties.
+
 
 ### Async
+async() block is used to create new zone.js environment for asynchronous code. For testing asynchronous code, instead of providing `() => { // test code here }` callback to `it()` method, use `async(() => { // test code here })` wrapper.
 
 ## Testing components
+For testing components I recommend to mock service dependencies. 
 
-
-More information about testing can be found here:
+## Sources
+### Angular 2 testing guide
 https://angular.io/docs/ts/latest/guide/testing.html
 
-Jasmine testing framework
+### Jasmine testing framework
 https://jasmine.github.io/2.0/introduction.html
 
 Screenshots of Jasmine test results:
