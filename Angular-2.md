@@ -2,7 +2,9 @@
 ### Required parameters
 Required parameters are specified in route. They need to be passed, component cannot be displayed properly without them. Example: 
 
-`{path:"technology-report/:exec", component: TechnologiesReport}`
+```javascript
+{path:"technology-report/:exec", component: TechnologiesReport}
+```
 
 **Accessing required parameters**
 
