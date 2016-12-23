@@ -1,4 +1,7 @@
 # Unit Testing Angular 2 Application
+## Executing tests
+To execute tests, use `karma start` command.
+
 ## Testing services
 
 ### Using Jasmine spy, controlling method calls
