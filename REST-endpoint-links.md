@@ -20,7 +20,7 @@
     * `depth` (int): How far in the graph to traverse. Default `0`.
     * `dedup` (bool): Deduplicate repeated vertices by only listing their `_id` property.  
          TODO: The client side will need to cache.  
-         Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/1871/by-type/WarArchiveModel>
+    Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/1871/by-type/WarArchiveModel>
 * GET <http://localhost:8080/windup-web-services/rest-furnace/graph/by-type/{type}>  
   Ex: <http://localhost:8080/windup-web-services/rest-furnace/graph/by-type/WarArchiveModel>
 * POST - create, PUT - update, DELETE - delete
