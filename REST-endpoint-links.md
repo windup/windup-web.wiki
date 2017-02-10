@@ -9,6 +9,9 @@
 * <http://localhost:8080/windup-web-services/rest/registeredApplications/list>  
 0/applicationGroup/executions/0/id
 
+### Groups
+
+### Projects
 
 ### Graph
 * GET <http://localhost:8080/windup-web-services/rest-furnace/graph/{executionID}/{id}>  
