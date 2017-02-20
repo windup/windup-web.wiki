@@ -13,6 +13,10 @@
 
 ### Adding a page component with navigation
 
+1. Add a component
+2. Add it to `app.routing.ts`
+3. TBD
+
 ### Adding a library
 
 1. Add to `/package.json`
