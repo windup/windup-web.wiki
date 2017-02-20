@@ -1,3 +1,25 @@
+## Checklists
+
+### Adding a component
+
+1. The class
+
+    @Component({
+        templateUrl: './checkboxes.component.html',
+        selector: 'wu-checkboxes'
+    })
+
+2. Add it to app.module.ts
+
+### Adding a page component with navigation
+
+### Adding a library
+
+1. Add to `/package.json`
+2. Run `yarn`
+3. Add `/yarn.lock` to git
+4. You might need to import it in `index.d.ts`
+
 ## Routing
 ### Required parameters
 Required parameters are specified in route. They need to be passed, component cannot be displayed properly without them. Example: 
