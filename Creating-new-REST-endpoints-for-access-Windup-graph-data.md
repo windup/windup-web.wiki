@@ -11,10 +11,12 @@
 
 3. Add a reference to your new service to RestApplicationFurnace in the services war
     - Inject the service. For example:
+
         `
         @Inject @FromFurnace
         private DependenciesReportResource dependenciesReportResource;
         `
+
     - Add a reference to it to the "getSingletons()" method
 
 4. That's it! Your service should now be available to Windup at /services/rest-furnace/
