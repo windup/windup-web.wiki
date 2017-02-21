@@ -27,4 +27,4 @@ There is one limitation for return types of Rest End point method:
 
 * It requires to be known to windup-web-services, so use only Java Types like `java.lang.Object`, Collections in the API interface. Do not expose Windup Types otherwise it could end up with `java.lang.TypeNotPresentException` even a Type is dependency in provided scope.
 
-* Type
+* DTO types in web-support/api need to be annotated with `@JsonIgnoreProperties({"handler", "delegate"})`, otherwise Jackson will serialize proxy related fields. Serializing proxy related fields can result in either duplicated data or crashes due to cycles in the data.
