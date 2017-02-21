@@ -4,10 +4,9 @@
 
 1. Create an interface in web-support/api
     - This should extend the FurnaceRESTGraphAPI
-    - NOTE: This interface provides several pieces of data to each REST endpoint implementation
+    - **NOTE**: This interface provides several pieces of data to each REST endpoint implementation
 
-1b. (optional) Create an required DTOs in the web-support/api module as well
-    - NOTE: It is generally a good idea to annotate the class with `@JsonIgnoreProperties({"handler", "delegate"})` in order to prevent jackson from inadvertently serializing proxy related fields.
+1b. (optional) Create an required DTOs in the web-support/api module as well. **NOTE**: It is generally a good idea to annotate the class with `@JsonIgnoreProperties({"handler", "delegate"})` in order to prevent jackson from inadvertently serializing proxy related fields.
 
 2. Create an implementation of this interface in web-support/impl
     - This should extend AbstractGraphResource as that provides a base set of functionality
