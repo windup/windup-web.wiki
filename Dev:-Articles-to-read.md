@@ -14,3 +14,6 @@ There are few UI techs, libraries and concepts we use that need broader explanat
 ## General concepts
 * [Simple app state & Redux](https://egghead.io/lessons/javascript-redux-describing-state-changes-with-actions)
 * [Quite a good list](https://medium.com/javascript-scene/top-javascript-frameworks-topics-to-learn-in-2017-700a397b711#.qbjbdig2x) on it's own
+
+## OpenShift
+* [OS 2 vs. OS 3](https://docs.openshift.com/enterprise/3.1/release_notes/v2_vs_v3.html)
