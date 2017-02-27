@@ -2,6 +2,7 @@ There are few UI techs, libraries and concepts we use that need broader explanat
 
 ## TypeScript
 * [ES6 features](http://es6-features.org/)
+* [Component events with EventEmitter and @Output in Angular 2+ ](https://toddmotto.com/component-events-event-emitter-output-angular-2)
 
 ## Angular
 * [CheatSheet](https://angular.io/cheatsheet)
