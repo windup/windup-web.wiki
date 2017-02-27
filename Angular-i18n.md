@@ -1,4 +1,3 @@
-# Angular i18n - localization and internationalization
 ## Translating templates
 ### Translating element
 Add `i18n` attribute to translated html elements. Example: 
