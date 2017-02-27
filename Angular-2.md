@@ -19,10 +19,10 @@
 
 ### Adding a library
 
-1. Add to `/package.json`
+1. Add to `/package.json`, or `npm install --save library-name`
 2. Run `yarn`
 3. Add `/yarn.lock` to git
-4. You might need to import it in `index.d.ts`
+4. You might need to import it in `index.d.ts`, or use `declare namespace/class/function` within the component `.ts`.
 
 ## Routing
 ### Required parameters
