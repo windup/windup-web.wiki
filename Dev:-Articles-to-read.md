@@ -7,6 +7,7 @@ There are few UI techs, libraries and concepts we use that need broader explanat
 ## Angular
 * [CheatSheet](https://angular.io/cheatsheet)
 * [Responding to Component Events](https://angular-2-training-book.rangle.io/handout/components/app_structure/responding_to_component_events.html)
+* [Some template binding tips](http://angularjs.blogspot.cz/2016/04/5-rookie-mistakes-to-avoid-with-angular.html)
 
 ## CSS
 * [CSS flex layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/), [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes#Playground)
