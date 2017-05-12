@@ -10,7 +10,7 @@ The following steps are required to do this:
 2. Run the build with the following paramters:
 ```
 mvn -Dwildfly.groupId=jboss-eap -Dwildfly.artifactId=jboss-eap-dist \
--Dversion.wildfly=7.0.0.GA Dwildfly.directory=jboss-eap-7.0 clean install
+-Dversion.wildfly=7.0.0.GA -Dwildfly.directory=jboss-eap-7.0 clean install
 ```
 
 This will produce an RHAMT distribution on EAP in the target folder.
