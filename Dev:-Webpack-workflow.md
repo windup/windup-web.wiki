@@ -5,7 +5,7 @@ Webpack is integrated to maven build, so `maven install` will run webpack compil
 
 ## Compilation
 _For development mode_, it is possible to use `webpack --watch` command, but you need to run it in `windup-web/ui/src/main/webapp` directory. 
-It will stay running and it will recompile source codes and place them into /target/windup-web directory. With exploded deployment explained in this tutorial https://github.com/windup/windup-web/wiki/Setting-up-Windup-web  changes will be immediately visible in the application.
+It will stay running and it will recompile source codes and place them into /target/windup-web directory. With exploded deployment explained in this tutorial https://github.com/windup/windup-web/wiki/Dev:-Setting-up-Windup-web  changes will be immediately visible in the application.
 
 
 ## Testing
