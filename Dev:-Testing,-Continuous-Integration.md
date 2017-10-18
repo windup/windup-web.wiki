@@ -83,3 +83,10 @@ https://jasmine.github.io/2.0/introduction.html
 
 Screenshots of Jasmine test results:
 http://wonka.mw.lab.eng.bos.redhat.com/jenkins/job/windup-web-pr-builder/ws/ui/target/screenshots/
+
+## End to end (e2e) integration tests
+### DOM e2e tests
+Execute `mvn test -pl tests/e2e`
+- if you want to see, what is going on, edit file `tests/e2e/src/main/npm/protractor.conf.js` and remove `--headless, --disable-gpu` parameters from `exports.config.capabilities.chromeOptions.args` array.
+
+### Visual Regression Tests
