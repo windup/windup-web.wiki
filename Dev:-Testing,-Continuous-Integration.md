@@ -105,7 +105,7 @@ Execute `mvn test -pl tests/e2e`
 Visual regression tests are executed in similar manner as e2e tests, they just require additional `-DvisualRegression` maven parameter. So to execute them, run `mvn test -pl tests/e2e -DvisualRegression`.
 
 Workflow: 
-1. First, reference screenshots need to be made (or updated). To do that, run `protractor protractor.visual-regression.conf.js --params.login.username test --params.login.password test --baseUrl http://localhost:8080/rhamt-web/ --params.baseUrl http://localhost:8080/rhamt-web/ --params.upload.filePath /home/dklingen/Downloads/mariadb-java-client-1.5.5.jar --params.captureImages true --params.visualRegression true`
-(TODO: Create configuration file).
+1. First, reference screenshots need to be made (or updated). To do that, run `npm run e2e-capture-reference` 
+(you will probably have to update parameters, copy file `protractor-params.template.js` to `protractor-params.js` and update parameters (URL, username, password, file path to some file which will be used for registering an application).
 
 2. Then you can run actual visual regression tests and if they fail, see `screenshots/diff` directory to diff images. I recommend manually starting them before making new publicly available build. I don't think it is good idea to have them in PR builder task, since they tend to have lot of false negatives and manual control of screenshots is required.
