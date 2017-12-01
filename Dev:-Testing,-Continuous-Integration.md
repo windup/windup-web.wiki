@@ -13,7 +13,7 @@ To create spy on existing object, call `spyOn(object, 'method')`. Now you can us
 Jasmine can be used to mock dependencies. It uses spies again, but when there is no existing object instance, it needs to create spy object using  `jasmine.createSpyObj`. First argument is name of created object and second argument is string array of method names.
 
 Usage might look like this:
-```
+```javascript
 let migrationIssuesSpy = jasmine.createSpyObj('MigrationIssuesService', [
                         'getAggregatedIssues',
                         'getIssuesPerFile'
@@ -24,7 +24,7 @@ let migrationIssuesSpy = jasmine.createSpyObj('MigrationIssuesService', [
 ### Mocking backend
 When you want to mock backend, you need to add this:
 
-```
+```javascript
 {
  provide: Http,
  useFactory: (backend: ConnectionBackend, defaultOptions: BaseRequestOptions) => {
@@ -41,7 +41,7 @@ To create mock response, call `connection.mockRespond` method. For most use case
 
 See example below:
 
-```
+```javascript
 it('Should make a POST request on backend with path', async(inject([FileService, MockBackend],
   (service: FileService, mockBackend: MockBackend) => {
 
@@ -71,6 +71,18 @@ If you need to create mock backend which will handle multiple requests with diff
 ### Async
 async() block is used to create new zone.js environment for asynchronous code. For testing asynchronous code, instead of providing `() => { // test code here }` callback to `it()` method, use `async(() => { // test code here })` wrapper.
 
+Or use (and this is probably better, since it is universal) `done` parameter. Example: 
+```javascript
+it(done, () => {
+  let x = 0;
+  setTimeout(() => {
+     expect(x).toBe(1);
+     done(); // here call done after finishing async action
+  }, 100);
+  x++;
+});
+```
+
 ## Testing components
 For testing components I recommend to mock service dependencies. 
 
@@ -90,3 +102,10 @@ Execute `mvn test -pl tests/e2e`
 - if you want to see, what is going on, edit file `tests/e2e/src/main/npm/protractor.conf.js` and remove `--headless, --disable-gpu` parameters from `exports.config.capabilities.chromeOptions.args` array.
 
 ### Visual Regression Tests
+Visual regression tests are executed in similar manner as e2e tests, they just require additional `-DvisualRegression` maven parameter. So to execute them, run `mvn test -pl tests/e2e -DvisualRegression`.
+
+Workflow: 
+1. First, reference screenshots need to be made (or updated). To do that, run `protractor protractor.visual-regression.conf.js --params.login.username test --params.login.password test --baseUrl http://localhost:8080/rhamt-web/ --params.baseUrl http://localhost:8080/rhamt-web/ --params.upload.filePath /home/dklingen/Downloads/mariadb-java-client-1.5.5.jar --params.captureImages true --params.visualRegression true`
+(TODO: Create configuration file).
+
+2. Then you can run actual visual regression tests and if they fail, see `screenshots/diff` directory to diff images. I recommend manually starting them before making new publicly available build. I don't think it is good idea to have them in PR builder task, since they tend to have lot of false negatives and manual control of screenshots is required.
