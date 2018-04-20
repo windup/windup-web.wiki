@@ -1,7 +1,7 @@
 # Webpack
 With webpack branch things get (hopefully) simplified quite a lot.
 
-Webpack is integrated to maven build, so `maven install` will run webpack compilation and karma unit tests.
+Webpack is integrated to maven build, so `mvn install` will run webpack compilation and karma unit tests.
 
 ## Compilation
 _For development mode_, it is possible to use `webpack --watch` command, but you need to run it in `windup-web/ui/src/main/webapp` directory. 
